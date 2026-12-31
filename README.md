@@ -7,7 +7,7 @@ Monitoring of my TOR Nodes (Relays)
 | [dftwiki](https://metrics.torproject.org/rs.html#details/BC4736C28F92AA35EF188E84503BFF81F100C325) | 🟢 running | Fast, Running, Stable, Valid | 18.0 Mbit/s | 290 | Brazil |
 | [dftwiki](https://metrics.torproject.org/rs.html#details/EA11D1FE98637CC0AE1CB3CA2F2638696C6156C8) | 🟢 running | Fast, Running, Stable, Valid | 64.8 Mbit/s | 3,500 | United States of America |
 
-_Last updated: 2026-12-30 21:39 UTC_
+_Last updated: 2026-12-31 20:16 UTC_
 <!-- RELAY-STATS:END -->
 
 ## Family Overview
